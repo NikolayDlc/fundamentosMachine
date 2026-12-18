@@ -1,0 +1,17 @@
+,tipo,valores_no_nulos,valores_faltantes,valores_unicos,descripcion
+id,int64,48895,0,48895,Identificador del anuncio
+name,str,48879,16,47905,Título del anuncio
+host_id,int64,48895,0,37457,Identificador del anfitrión
+host_name,str,48874,21,11452,Nombre del anfitrión
+neighbourhood_group,str,48895,0,5,Distrito de Nueva York
+neighbourhood,str,48895,0,221,Barrio
+latitude,float64,48895,0,19048,Latitud en grados
+longitude,float64,48895,0,14718,Longitud en grados
+room_type,str,48895,0,3,Modalidad de alojamiento
+price,int64,48895,0,674,Tarifa anunciada en USD por noche
+minimum_nights,int64,48895,0,109,Estancia mínima en noches
+number_of_reviews,int64,48895,0,394,Número de reseñas acumuladas
+last_review,str,38843,10052,1764,Fecha de la última reseña registrada
+reviews_per_month,float64,38843,10052,937,Promedio mensual de reseñas
+calculated_host_listings_count,int64,48895,0,47,Cantidad de anuncios del anfitrión en el conjunto
+availability_365,int64,48895,0,366,Días disponibles en un horizonte de 365 días
